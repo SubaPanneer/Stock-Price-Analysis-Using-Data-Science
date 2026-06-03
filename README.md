@@ -59,5 +59,3 @@ The dataset contains historical stock market data with daily stock prices.
 - Statistical Analysis
 - Exploratory Data Analysis
 - Financial Data Analytics
-
-MCA Graduate | Data Science Enthusiast | Machine Learning Aspirant
